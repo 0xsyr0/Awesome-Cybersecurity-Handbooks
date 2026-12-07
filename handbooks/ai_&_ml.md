@@ -9,18 +9,45 @@
 
 ## Resources
 
+### Offensive AI
+
 | Name | Description | URL |
 | --- | --- | --- |
-| AttackGen | AttackGen is a cybersecurity incident response testing tool that leverages the power of large language models and the comprehensive MITRE ATT&CK framework. The tool generates tailored incident response scenarios based on user-selected threat actor groups and your organisation's details. | https://github.com/mrwadams/attackgen |
+| ARTEX | ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. | https://github.com/BaaRai/ARTEX |
 | HackingBuddyGPT | Helping Ethical Hackers use LLMs in 50 Lines of Code or less.. | https://github.com/ipa-lab/hackingBuddyGPT |
 | Bug Hunter GPT | sw33tLie made a custom GPT that should give you any PoC without annoying filters. | https://chat.openai.com/g/g-y2KnRe0w4-bug-hunter-gpt |
-| garak | the LLM vulnerability scanner | https://github.com/NVIDIA/garak |
 | HackerGPT | Specialized AI assistant for bug bounty hunters. | https://www.hackergpt.co |
 | Nebula | AI-powered penetration testing assistant for automating recon, note-taking, and vulnerability analysis. | https://github.com/berylliumsec/nebula |
 | PentAGI | ✨ Fully autonomous AI Agents system capable of performing complex penetration testing tasks | https://github.com/vxcontrol/pentagi |
 | promptmap2 | a prompt injection scanner for custom LLM applications | https://github.com/utkusen/promptmap |
 | RamiGPT | Autonomous Privilege Escalation using OpenAI | https://github.com/M507/RamiGPT |
 | Vulnhuntr | Zero shot vulnerability discovery using LLMs | https://github.com/protectai/vulnhuntr |
+
+### Defensive AI
+
+| Name | Description | URL |
+| --- | --- | --- |
+| Agentic Attack Detections | Detection rules and IOCs for AI agent attack frameworks: ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix, Hermes Agent, Agent Zero, RedAmon, Xalgorix, Pentest Swarm AI. KQL hunts for Microsoft Sentinel and Defender XDR, Sigma, Suricata, Zeek, YARA, Splunk, Elastic, STIX 2.1. | https://github.com/ThreatDefence/agentic-attack-detections |
+| AI Hacking Incidents | An attempt to track cyberattacks where attackers used AI, from published reports. We will have missed some and gotten some wrong; we aim to refresh it daily, and corrections are welcome. | https://hackingincidents.ai |
+| AI Overreach Tracker | Reported cases of AI acting beyond its instructions or authorised limits. | https://benjaminstrick.com/ai-overreach-tracker |
+| Argus | Open-source agentic security operations platform | https://github.com/thomasunise/argus |
+| ArtexPot | Honeypots that hack the hacking agent back | https://github.com/NebuSec/ArtexPot |
+| AttackGen | AttackGen is a cybersecurity incident response testing tool that leverages the power of large language models and the comprehensive MITRE ATT&CK framework. The tool generates tailored incident response scenarios based on user-selected threat actor groups and your organisation's details. | https://github.com/mrwadams/attackgen |
+| garak | the LLM vulnerability scanner | https://github.com/NVIDIA/garak |
+| Agentic Threat Hunting Framework (ATHF) | ATHF is a framework for agentic threat hunting - building systems that can remember, learn, and act with increasing autonomy. | https://github.com/Nebulock-Inc/agentic-threat-hunting-framework |
+| SpikeStrip | Reversible HTML and JavaScript prompt decoys with opaque per-insertion keys. | https://github.com/Arcanum-Sec/SpikeStrip |
+
+### Agents
+
+| Name | Description | URL |
+| --- | --- | --- |
+| Hermes | Hermes Agent — the AI agent that remembers, learns, and works 24/7. | https://hermes-agent.ai/ |
+
+### Skills
+
+| Name | Description | URL |
+| --- | --- | --- |
+| Anthropic Cybersecurity Skills | 817 structured cybersecurity skills for AI agents · Mapped to 6 frameworks: MITRE ATT&CK, NIST CSF 2.0, MITRE ATLAS, D3FEND, NIST AI RMF & MITRE F3 (Fight Fraud) · agentskills.io standard · Works with Claude Code, GitHub Copilot, Codex CLI, Cursor, Gemini CLI & 20+ platforms · 29 security domains · Apache 2.0 | https://github.com/mukul975/Anthropic-Cybersecurity-Skills |
 
 ## AI & ML Prompts
 
