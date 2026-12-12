@@ -5,6 +5,7 @@
 ## Table of Contents
 
 - [AI & ML Prompts](#ai-and--ml-prompts)
+- [ARTEX](#artex)
 - [LinkedIn Profile Prompt Attack](#linkedin-profile-prompt-attack)
 
 ## Resources
@@ -127,6 +128,63 @@ For each identifier endpoint:
 - Highlight potential security concerns you notice in endpoint implementations (such as insecure authentication practices or overly permissive endpoints).
 
 The output should be in markdown and it provides actionable reconnaissance data that directly support further security testing and clearly highlights immediate security concerns.
+```
+
+## ARTEX
+
+### Installation
+
+```console
+$ git clone https://github.com/BaaRai/ARTEX.git
+$ cd ARTEX
+$ ./install.sh
+```
+
+```console
+$ sudo docker compose logs artex | grep "Setup token"
+```
+
+or
+
+```console
+$ sudo docker compose restart
+$ sudo docker compose logs -f artex
+```
+
+> http://localhost:8787/
+
+### SOCK5 Proxy for Container Installation
+
+```python
+python3 -c "
+import socket,threading,struct,select
+def h(c,a):
+ r=None
+ try:
+  d=c.recv(258);c.send(bytes([5,0]))
+  d=c.recv(4);atyp=d[3]
+  if atyp==1: ip=socket.inet_ntoa(c.recv(4))
+  elif atyp==3: ip=c.recv(c.recv(1)[0]).decode()
+  p=struct.unpack('!H',c.recv(2))[0]
+  print(f'-> {ip}:{p}')
+  r=socket.create_connection((ip,p),10)
+  c.send(bytes([5,0,0,1,0,0,0,0,0,0]))
+  r.settimeout(None);c.settimeout(None)
+  while True:
+   rs,_,_=select.select([c,r],[],[],60)
+   if not rs: break
+   for s in rs:
+    dd=s.recv(4096)
+    if not dd: return
+    (r if s is c else c).sendall(dd)
+ except: pass
+ finally:
+  [x.close() for x in [c,r] if x]
+s=socket.socket();s.setsockopt(socket.SOL_SOCKET,socket.SO_REUSEADDR,1)
+s.bind(('0.0.0.0',1337));s.listen(50);print('SOCKS5 ready on :1337')
+while True:
+ c,a=s.accept();threading.Thread(target=h,args=(c,a),daemon=True).start()
+"
 ```
 
 ## LinkedIn Profile Prompt Attack
