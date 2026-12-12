@@ -33,6 +33,7 @@
 | Recon-ng | Open Source Intelligence gathering tool aimed at reducing the time spent harvesting information from open sources. | https://github.com/lanmaster53/recon-ng |
 | Sherlock | Hunt down social media accounts by username across social networks. | https://github.com/sherlock-project/sherlock |
 | tweets_analyzer | Tweets metadata scraper & activity analyzer | https://github.com/x0rz/tweets_analyzer |
+| UserSearch | Username, email and phone searches with integrated premium OSINT data. Some username checks need no account; full access requires an account and premium data is paid. | https://usersearch.com/ |
 
 ## Fast Google Dorks Scan
 
