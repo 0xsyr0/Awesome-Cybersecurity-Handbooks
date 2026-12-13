@@ -21,6 +21,7 @@
 | Nebula | AI-powered penetration testing assistant for automating recon, note-taking, and vulnerability analysis. | https://github.com/berylliumsec/nebula |
 | PentAGI | ✨ Fully autonomous AI Agents system capable of performing complex penetration testing tasks | https://github.com/vxcontrol/pentagi |
 | promptmap2 | a prompt injection scanner for custom LLM applications | https://github.com/utkusen/promptmap |
+| Uncensored LLMs for Offensive Security | Uncensored AI models or those fine-tuned for cybersecurity tasks. | https://github.com/JoasASantos/Offensive-Security-AI-Models |
 | RamiGPT | Autonomous Privilege Escalation using OpenAI | https://github.com/M507/RamiGPT |
 | Vulnhuntr | Zero shot vulnerability discovery using LLMs | https://github.com/protectai/vulnhuntr |
 
