@@ -15,6 +15,7 @@
 | Name | Description | URL |
 | --- | --- | --- |
 | ARTEX | ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. | https://github.com/BaaRai/ARTEX |
+| ARTEX-Ultra | A self-defending security agent platform (Go backend + Next.js frontend): LLM multi-agent penetration testing, wrapped in a policy gate that explains and audits every tool call. | https://github.com/markmini1234/ARTEX-Ultra |
 | HackingBuddyGPT | Helping Ethical Hackers use LLMs in 50 Lines of Code or less.. | https://github.com/ipa-lab/hackingBuddyGPT |
 | Bug Hunter GPT | sw33tLie made a custom GPT that should give you any PoC without annoying filters. | https://chat.openai.com/g/g-y2KnRe0w4-bug-hunter-gpt |
 | HackerGPT | Specialized AI assistant for bug bounty hunters. | https://www.hackergpt.co |
